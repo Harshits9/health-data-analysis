@@ -1,0 +1,20 @@
+{
+    "total_countries": 45,
+    "global_averages": {
+        "obesity_rate_pct": 19.84,
+        "life_expectancy_years": 75.66,
+        "diabetes_rate_pct": 8.43
+    },
+    "obesity_by_region": {
+        "Americas": 27.61,
+        "Europe": 23.44,
+        "Asia": 6.68,
+        "Middle East": 30.9,
+        "Africa": 15.78,
+        "Oceania": 29.9
+    },
+    "most_obese_country": "United States",
+    "least_obese_country": "Vietnam",
+    "highest_life_expectancy": "Japan",
+    "lowest_life_expectancy": "Nigeria"
+}
